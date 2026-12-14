@@ -72,7 +72,7 @@ export const profile = {
   phone: "+91-9730927203",
   location: "Nagpur, Maharashtra, India",
   badgeId: "AZ-0223-FS",
-  bio: "Full-stack developer with 5 years of experience — 4 building scalable web apps with React, Next.js, TypeScript, Node.js and MySQL, plus a year of Java 8 and Spring Boot in banking. I ship REST APIs, secure auth (JWT, OAuth2, RBAC), Stripe subscriptions, LLM-powered features and AWS deployments in Agile teams.",
+  bio: "Full-stack developer with 5 years of relevant software development experience — 4 years of hands-on MERN-stack work (React, Next.js, TypeScript, Node.js, Express and MySQL) plus a year of Java 8 and Spring Boot in banking. I ship REST APIs, secure auth (JWT, OAuth2, RBAC), Stripe subscriptions, LLM-powered features and AWS deployments in Agile teams.",
   links: {
     resume: "/resume.pdf",
     github: "https://github.com/akhilza",
@@ -88,7 +88,9 @@ export const profile = {
   ],
   quote: "From the database to the last pixel.",
   stats: [
-    { value: "5+", label: "Years building" },
+    { value: "5", label: "Years relevant experience" },
+    { value: "4+", label: "Years full stack" },
+    { value: "1+", label: "Year Java & Spring Boot" },
     { value: "6", label: "Production projects" },
     { value: "5", label: "Certifications" },
   ],
@@ -366,7 +368,7 @@ export const timeline: TimelineEvent[] = [
 ];
 
 export const achievements: Achievement[] = [
-  { value: 5, suffix: "+", label: "Years of experience", detail: "4 in modern web, 1+ in Java & Spring Boot banking", size: "lg" },
+  { value: 5, suffix: "+", label: "Years of relevant experience", detail: "4+ years MERN stack, 1+ year Java & Spring Boot banking", size: "lg" },
   { value: 6, suffix: "", label: "Production projects", detail: "Plus 3 personal projects shipped", size: "md" },
   { value: 5, suffix: "", label: "Certifications", detail: "Anthropic, IBM, HP LIFE, HackerRank", size: "sm" },
   { value: 50, suffix: "%", label: "Faster setup", detail: "AI program generation in PulseFit", size: "sm" },

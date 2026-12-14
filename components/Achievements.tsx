@@ -61,7 +61,8 @@ function CodeDecor() {
           <span className="h-2 w-2 rounded-full bg-[#28c840]" />
         </div>
         <p><span className="text-[#c792ea]">const</span> <span className="text-[#82aaff]">dev</span> <span className="text-white/50">=</span> {"{"}</p>
-        <p className="pl-4"><span className="text-[#f78c6c]">years</span>: <span className="text-amber2">5</span>,</p>
+        <p className="pl-4"><span className="text-[#f78c6c]">relevantYears</span>: <span className="text-amber2">5</span>,</p>
+        <p className="pl-4"><span className="text-[#f78c6c]">mernYears</span>: <span className="text-amber2">4</span>,</p>
         <p className="pl-4"><span className="text-[#f78c6c]">stack</span>: [<span className="text-[#c3e88d]">&quot;React&quot;</span>,</p>
         <p className="pl-10"><span className="text-[#c3e88d]">&quot;Node&quot;</span>, <span className="text-[#c3e88d]">&quot;Java&quot;</span>],</p>
         <p className="pl-4"><span className="text-[#f78c6c]">status</span>: <span className="text-[#c3e88d]">&quot;shipping&quot;</span></p>

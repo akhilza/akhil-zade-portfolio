@@ -3,7 +3,8 @@ import Reveal from "./Reveal";
 import ResumeViewer from "./ResumeViewer";
 
 const highlights = [
-  { k: "Experience", v: "5 years · Java, React, Next.js, Node.js" },
+  { k: "Relevant experience", v: "5 years · Java, React, Next.js, Node.js" },
+  { k: "MERN stack", v: "4 years · React, Node.js, Express, MySQL" },
   { k: "Delivered", v: "6 production + 3 personal projects" },
   { k: "Certified", v: "5 professional certifications" },
   { k: "Availability", v: "Immediate joiner" },
